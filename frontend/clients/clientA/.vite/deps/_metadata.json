@@ -1,0 +1,61 @@
+{
+  "hash": "3533f3e1",
+  "configHash": "a4a531f3",
+  "lockfileHash": "527ab8d5",
+  "browserHash": "b8769d98",
+  "optimized": {
+    "react/jsx-dev-runtime": {
+      "src": "../../../../node_modules/react/jsx-dev-runtime.js",
+      "file": "react_jsx-dev-runtime.js",
+      "fileHash": "93d207aa",
+      "needsInterop": true
+    },
+    "react": {
+      "src": "../../../../node_modules/react/index.js",
+      "file": "react.js",
+      "fileHash": "bfc905cf",
+      "needsInterop": true
+    },
+    "react-dom/client": {
+      "src": "../../../../node_modules/react-dom/client.js",
+      "file": "react-dom_client.js",
+      "fileHash": "6bb8bfe3",
+      "needsInterop": true
+    },
+    "react-router-dom": {
+      "src": "../../../../node_modules/react-router-dom/dist/index.mjs",
+      "file": "react-router-dom.js",
+      "fileHash": "9874d864",
+      "needsInterop": false
+    },
+    "gsap": {
+      "src": "../../../../node_modules/gsap/index.js",
+      "file": "gsap.js",
+      "fileHash": "756de0d2",
+      "needsInterop": false
+    },
+    "gsap/ScrollTrigger": {
+      "src": "../../../../node_modules/gsap/ScrollTrigger.js",
+      "file": "gsap_ScrollTrigger.js",
+      "fileHash": "b192a253",
+      "needsInterop": false
+    },
+    "lenis": {
+      "src": "../../../../node_modules/lenis/dist/lenis.mjs",
+      "file": "lenis.js",
+      "fileHash": "7255bfa6",
+      "needsInterop": false
+    }
+  },
+  "chunks": {
+    "chunk-QNQ4YUD3": {
+      "file": "chunk-QNQ4YUD3.js"
+    },
+    "chunk-WSUHOVOI": {
+      "file": "chunk-WSUHOVOI.js"
+    },
+    "chunk-YLJ4XMA6": {
+      "file": "chunk-YLJ4XMA6.js"
+    }
+  }
+}
